@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raghav Arora • Cinematic Reality Architect</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+        <div class="loader-container">
+            <div class="loader-ring"></div>
+            <div class="loader-ring-2"></div>
+            <div class="loader-ring-3"></div>
+            <div class="loader-text">INITIALIZING REALITY</div>
+            <div class="loader-progress">
+                <div id="progress-bar" style="width: 0%;"></div>
+            </div>
+            <div class="loader-percent" id="loader-percent">0%</div>
+            <div class="loader-sub">LOADING CYBERNETIC INTERFACE</div>
+        </div>
+    </div>
+
+    <!-- ========== CURSOR ========== -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- ========== 3D BACKGROUND ========== -->
+    <div id="three-container"></div>
+
+    <!-- ========== ANIMATED ORBS ========== -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main id="main-content">
+
+        <!-- ===== NAVIGATION ===== -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-logo">
+                <span class="logo-text">RA</span>
+                <span class="logo-dot"></span>
+                <span class="logo-sub">STUDIO</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+            <div class="nav-hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section id="hero" class="section">
+            <div class="hero-wrapper">
+                <div class="hero-left">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        OPEN FOR PROJECTS 2026
+                    </div>
+                    <div class="hero-title-wrapper">
+                        <h1 class="hero-title">
+                            <span class="glitch-text" data-text="RAGHAV">RAGHAV</span>
+                            <span class="hero-subtitle">ARORA</span>
+                        </h1>
+                        <div class="hero-typed-wrapper">
+                            <span class="typed-prefix">✦</span>
+                            <span id="typed-text" class="typed-text"></span>
+                            <span class="typed-cursor">|</span>
+                        </div>
+                    </div>
+                    <div class="hero-desc-wrapper">
+                        <p class="hero-desc">I turn raw footage into immersive realities.</p>
+                        <div class="hero-tags">
+                            <span>After Effects</span>
+                            <span>VFX</span>
+                            <span>Motion Graphics</span>
+                            <span>Color Grading</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#work" class="btn-primary magnetic">
+                            <span>Explore Work</span>
+                            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="https://wa.me/918839126379" target="_blank" class="btn-whatsapp magnetic">
+                            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-stats">
+                        <div class="hero-stat" data-count="2">
+                            <span class="stat-number-hero">0</span>
+                            <span class="stat-label-hero">Years Experience</span>
+                        </div>
+                        <div class="hero-stat" data-count="50">
+                            <span class="stat-number-hero">0</span>
+                            <span class="stat-label-hero">Projects</span>
+                        </div>
+                        <div class="hero-stat" data-count="100">
+                            <span class="stat-number-hero">0</span>
+                            <span class="stat-label-hero">Happy Clients</span>
+                        </div>
+                    </div>
+                    <div class="hero-scroll-indicator">
+                        <span>Scroll to explore</span>
+                        <div class="scroll-line"></div>
+                        <div class="scroll-arrow">↓</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WORK SECTION ===== -->
+        <section id="work" class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Featured <span>Realities</span></h2>
+                <p class="section-subtitle">Cinematic edits that stop the scroll</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="work-grid">
+                <div class="work-card tilt-card" data-index="0">
+                    <div class="work-card-thumb vertical">
+                        <video src="Sample 1.mp4" muted playsinline preload="metadata"></video>
+                        <div class="work-card-overlay">
+                            <div class="play-btn">
+                                <span>▶</span>
+                            </div>
+                            <div class="work-card-glow"></div>
+                        </div>
+                    </div>
+                    <div class="work-card-info">
+                        <div class="work-card-number">01</div>
+                        <h3>Sample 01</h3>
+                        <p>Cinematic VFX · Motion Graphics</p>
+                        <div class="work-card-tags">
+                            <span>After Effects</span>
+                            <span>VFX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card tilt-card" data-index="1">
+                    <div class="work-card-thumb vertical">
+                        <video src="Sample 2.mp4" muted playsinline preload="metadata"></video>
+                        <div class="work-card-overlay">
+                            <div class="play-btn">
+                                <span>▶</span>
+                            </div>
+                            <div class="work-card-glow"></div>
+                        </div>
+                    </div>
+                    <div class="work-card-info">
+                        <div class="work-card-number">02</div>
+                        <h3>Sample 02</h3>
+                        <p>Color Grading · Reel Edit</p>
+                        <div class="work-card-tags">
+                            <span>Color Grading</span>
+                            <span>Premiere Pro</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card tilt-card" data-index="2">
+                    <div class="work-card-thumb vertical">
+                        <video src="Sample 3.mp4" muted playsinline preload="metadata"></video>
+                        <div class="work-card-overlay">
+                            <div class="play-btn">
+                                <span>▶</span>
+                            </div>
+                            <div class="work-card-glow"></div>
+                        </div>
+                    </div>
+                    <div class="work-card-info">
+                        <div class="work-card-number">03</div>
+                        <h3>Sample 03</h3>
+                        <p>VFX Compositing · Short-Form</p>
+                        <div class="work-card-tags">
+                            <span>VFX</span>
+                            <span>Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Cybernetic <span>Core</span></h2>
+                <p class="section-subtitle">My digital arsenal</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-icon">⚡</span>
+                        <div class="skill-icon-glow"></div>
+                    </div>
+                    <h4>After Effects</h4>
+                    <p>Motion design & compositing</p>
+                    <div class="skill-bar"><div style="width: 95%"></div></div>
+                    <div class="skill-percent">95%</div>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-icon">✦</span>
+                        <div class="skill-icon-glow"></div>
+                    </div>
+                    <h4>Motion Graphics</h4>
+                    <p>Dynamic animations & transitions</p>
+                    <div class="skill-bar"><div style="width: 90%"></div></div>
+                    <div class="skill-percent">90%</div>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-icon">◈</span>
+                        <div class="skill-icon-glow"></div>
+                    </div>
+                    <h4>VFX Compositing</h4>
+                    <p>Visual effects & integration</p>
+                    <div class="skill-bar"><div style="width: 85%"></div></div>
+                    <div class="skill-percent">85%</div>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-icon">🎨</span>
+                        <div class="skill-icon-glow"></div>
+                    </div>
+                    <h4>Color Grading</h4>
+                    <p>Cinematic color correction</p>
+                    <div class="skill-bar"><div style="width: 88%"></div></div>
+                    <div class="skill-percent">88%</div>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-icon">🔊</span>
+                        <div class="skill-icon-glow"></div>
+                    </div>
+                    <h4>Sound Design</h4>
+                    <p>Audio mixing & effects</p>
+                    <div class="skill-bar"><div style="width: 80%"></div></div>
+                    <div class="skill-percent">80%</div>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-icon">✧</span>
+                        <div class="skill-icon-glow"></div>
+                    </div>
+                    <h4>Premiere Pro</h4>
+                    <p>Video editing & assembly</p>
+                    <div class="skill-bar"><div style="width: 85%"></div></div>
+                    <div class="skill-percent">85%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Crafting <span>Visual Stories</span></h2>
+                <p class="section-subtitle">The philosophy behind the frame</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text-wrapper">
+                    <div class="about-quote">"</div>
+                    <p class="about-big-text">I am a short-form video editor with <span>2 years</span> of deep experience in Adobe After Effects.</p>
+                    <p class="about-text">I specialise in cinematic edits, advanced VFX and motion graphics built for reels and social media.</p>
+                    <p class="about-text">Every frame is a design decision. Every cut is intentional. I do not just edit — I craft experiences that connect with audiences.</p>
+                    <div class="about-cta">
+                        <a href="#contact" class="btn-primary magnetic">Let's Work Together</a>
+                    </div>
+                </div>
+                <div class="about-process">
+                    <h4>My Process</h4>
+                    <div class="process-step">
+                        <span class="step-number">01</span>
+                        <div>
+                            <h5>Brief & Discovery</h5>
+                            <p>Understand your vision, audience and platform.</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-number">02</span>
+                        <div>
+                            <h5>Raw Cut</h5>
+                            <p>Build the structure — strongest moments, pacing, narrative flow.</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-number">03</span>
+                        <div>
+                            <h5>VFX & Motion</h5>
+                            <p>Transitions, compositing, motion graphics. This is where the magic happens.</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-number">04</span>
+                        <div>
+                            <h5>Color & Delivery</h5>
+                            <p>Cinematic grade, audio mix and platform-ready export.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Let's Build <span>Something</span></h2>
+                <p class="section-subtitle">Ready to create something extraordinary?</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <span class="form-focus"></span>
+                        <span class="form-label">Name</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <span class="form-focus"></span>
+                        <span class="form-label">Email</span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+                        <span class="form-focus"></span>
+                        <span class="form-label">Message</span>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full magnetic">
+                        <span>Send Message</span>
+                        <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+                
+                <div class="contact-info-wrapper">
+                    <div class="contact-card">
+                        <h4>Direct Contact</h4>
+                        <a href="https://wa.me/918839126379" target="_blank" class="contact-link whatsapp-link">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <span class="contact-label">WhatsApp</span>
+                                <span class="contact-value">+91 88391 26379</span>
+                            </div>
+                            <span class="contact-arrow">→</span>
+                        </a>
+                        <a href="mailto:raghavarora170510cricket@gmail.com" class="contact-link">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">raghavarora170510cricket@gmail.com</span>
+                            </div>
+                            <span class="contact-arrow">→</span>
+                        </a>
+                        <div class="contact-link">
+                            <span class="contact-icon">🎬</span>
+                            <div>
+                                <span class="contact-label">Speciality</span>
+                                <span class="contact-value">Cinematic Reels · VFX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-availability">
+                        <span class="status-dot"></span>
+                        <span>Available for projects in 2026</span>
+                        <span class="status-text">Let's create magic ✦</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 Raghav Arora. Built with 🚀</p>
+                <div class="footer-socials">
+                    <a href="https://wa.me/918839126379" target="_blank">WhatsApp</a>
+                    <a href="mailto:raghavarora170510cricket@gmail.com">Email</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
